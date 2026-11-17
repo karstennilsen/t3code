@@ -6,6 +6,7 @@ import { ja } from "./ja";
 import { ko } from "./ko";
 import { pl } from "./pl";
 import type { Locale } from "./locales";
+import { nl } from "./nl";
 import { ptBR } from "./pt-BR";
 import { ru } from "./ru";
 import { zh } from "./zh";
@@ -21,6 +22,7 @@ const MESSAGES: Record<Locale, Messages> = {
   ko,
   pl,
   ru,
+  nl,
 };
 
 export const messagesFor = (locale: Locale): Messages => MESSAGES[locale];
