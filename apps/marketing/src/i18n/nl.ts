@@ -5,8 +5,9 @@ export const nl: Messages = {
     defaultTitle: "T3 Code",
     defaultDescription: "T3 Code. Het opensource commandocentrum voor coding agents.",
     socialImageAlt:
-      "T3 Code: het opensource commandocentrum voor coding agents, met Claude Code, Codex, Cursor, OpenCode, Grok en Antigravity.",
+      "T3 Code: het opensource commandocentrum voor coding agents, met Claude Code, Codex, OpenCode, Grok Build, Muse Code en Antigravity.",
     homeLabel: "Startpagina van T3 Code",
+    docs: "Documentatie",
     download: "Downloaden",
     starsLabel: "Geef T3 Code een ster op GitHub, {stars} sterren",
     githubStars: "{stars} GitHub-sterren",
@@ -23,7 +24,7 @@ export const nl: Messages = {
     description: "T3 Code. Het opensource commandocentrum voor coding agents.",
     heroTitle: ["Het opensource", "commandocentrum", "voor coding agents."],
     heroSub:
-      "Stuur Claude Code, Codex, Antigravity, OpenCode, Cursor en Grok aan vanuit één plek. Gebruik je eigen abonnement. Fork het geheel.",
+      "Stuur Claude Code, Codex, Antigravity, OpenCode, Grok Build en Muse Code aan vanuit één plek. Gebruik je eigen abonnement. Fork het geheel.",
     downloadForMac: "Downloaden voor macOS",
     downloadForWindows: "Downloaden voor Windows",
     downloadForLinux: "Downloaden voor Linux",
@@ -38,7 +39,7 @@ export const nl: Messages = {
     readPost: "Lees het bericht van {handle} op X",
     harnessTitle: "Neem je eigen abonnement mee",
     harnessBody:
-      "T3 Code verkoopt geen tokens door. Koppel Claude Code, Codex, Antigravity, OpenCode, Cursor of Grok met de inloggegevens die je al hebt. Wij regelen de orkestratie, jij houdt je abonnement.",
+      "T3 Code verkoopt geen tokens door. Koppel Claude Code, Codex, Antigravity, OpenCode, Grok Build of Muse Code met de inloggegevens die je al hebt. Wij regelen de orkestratie, jij houdt je abonnement.",
     googleSignIn: "Inloggen met Google",
     harnessPoints: [
       "Geen doorverkochte sleutels. Geen quotumlimieten.",
