@@ -76,6 +76,11 @@
   "d203713c8ff65b1e": "PR's",
   "307416b42698c471": "Issues",
   "9549028c19657d3b": "Workflow",
+  "875130258f1dc96e": [
+    "Kan '",
+    ["name"],
+    "' niet uploaden. Controleer de verbinding en probeer het opnieuw."
+  ],
   "f080d6e3b4b5fd44": ["Verwijder bijlagen tot er hooguit ", ["max"], " over zijn."],
   "35325225704f953e": "Mislukte bijlage opnieuw proberen of verwijderen",
   "3b7e9f240a52a34f": "Deze server ondersteunt geen uploads van afbeeldingen.",
@@ -462,6 +467,20 @@
   "3ca50086601d8df1": "Pad kopiëren",
   "d3fb0919525e849b": "Dit bestand bevat binaire gegevens en kan niet als tekst worden getoond.",
   "aba618e6a2fb5f83": "Voorbeeld beperkt tot de eerste 1 MB van een ingekort bestand.",
+  "2f88c222a37f8bb1": "Tik op een andere regel om een bereik te selecteren",
+  "96d0a9d0e6ec43e4": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " regel"],
+        "other": [["count"], " regels"]
+      }
+    ]
+  ],
+  "1d693f240f41851d": "Citeren",
+  "742ebcf8df19d4d8": "Opmerking",
+  "33e4f8947262aec9": "Geciteerd in concept",
   "403fdca2e97382a8": "Bestanden niet beschikbaar",
   "647d0f1fcd176e83": "Bestanden laden…",
   "51b91978b22fe2c8": "Bestanden zoeken…",
@@ -2214,19 +2233,19 @@
   "01b45ad6a6f25940": "Ongeldige QR-code",
   "67fd501fd7aa6a46": "De gescande QR-code wordt niet herkend.",
   "43f4881f5172b3f8": "Tik om te scannen",
-  "fe7ed9a799b19956": [
-    "Scan de code van ",
-    ["command"],
-    " of uit Verbindingen in de instellingen op de desktop"
-  ],
-  "aa07e5e83f9b1045": "Of voer hem in",
+  "c7cdc09400dfe9c4": ["Welkom bij ", ["product"]],
+  "c6dc5a0c83a29571": "Log één keer in om verbinding te maken met al je computers.",
+  "7359ca37864018a9": "Liever lokaal verbinden",
+  "099277a4acd415fa": "Koppelen met een QR-code of adres",
+  "51152091b17b1cf2": "Maak automatisch verbinding met al je computers.",
+  "f98291ef4a631feb": ["Open op de desktop Delen en toegang of voer ", ["command"], " uit."],
+  "be83fe1c42b81898": "Of voer het adres en de code in",
   "85a52700c61c0ced": "Adres",
   "0c883e0c85fa0dc2": "Code",
   "1beaf4a85c14844b": "Koppelcode",
   "db241d2806290873": "Voor machines in je lokale netwerk of tailnet. De machine houdt zijn eigen inloggegevens voor aanbieders.",
   "28bf693bf7f84961": "Of gebruik de beheerde relay",
   "52e33943213027a8": ["Inloggen bij ", ["product"]],
-  "215302adde97fdc9": "Bereik je machines overal vandaan, zonder netwerk in te stellen.",
   "80015361e96c9fa9": "Systeem",
   "16f6b88e3730bacf": "Licht",
   "72fcf8a60ce58eb4": "Donker",
@@ -2415,10 +2434,9 @@
   "7649181bd2173f19": "Automatisch",
   "1c3550ca6f3e631a": "Agents melden ook zelf problemen met T3 Code waar ze tegenaan lopen.",
   "7f4410b72f4ab572": ["Bèta: ", ["feature"]],
-  "1c1929d5704758d3": "Gekoppelde omgevingen",
-  "c7bf5f50c9f01bd4": "Laat agents op een machine werken op je andere machines, en die van hen op deze machine. Zet het per machine aan. Als het uit staat, start er niets nieuws via een koppeling; lopende taken worden afgemaakt.",
   "eaa192350a5a77de": "Snelle worktree-checkout",
   "852caba091be79ab": "Op een Mac worden nieuwe worktrees gekloond vanuit een checkout in de cache in de T3-thuismap, in plaats van elk bestand te schrijven. Als dat niet lukt, wordt de gewone checkout van Git gebruikt. Uitzetten verwijdert de cache.",
+  "bfe8496c33b2169d": "Comprimeren op de achtergrond",
   "6bcab932555ed08c": "Rapporten gaan naar het T3-team. Een rapport waar je zelf om vraagt, zie je eerst in een kaart, met een overzicht van de laatste beurten. Zet daar Gesprek meesturen aan om de berichten toe te voegen van de beurten waar het rapport over gaat.",
   "e16a9dad2a2b646f": "Verbind een omgeving om de bèta's ervan te proberen.",
   "115808deb6cce3ae": "Bèta: feedback van agents",
@@ -2480,6 +2498,7 @@
   ],
   "63b1d0d5fac389c6": "Live Activities niet beschikbaar",
   "afe11ecd36dac56f": "Kan updates over agentactiviteit niet inschakelen.",
+  "d54834c9ff78cc32": "Kan updates over agentactiviteit niet uitzetten.",
   "8550992440d452e9": "Live Updates van agents",
   "6d63f6013a39f986": "Lopende agentactiviteit",
   "776b65760a83bf16": "Updates via Live Activities",
@@ -3165,7 +3184,6 @@
   "a30f97d7f85ecb99": "Gekozen",
   "de8c535b20542f32": "Vergeten",
   "c067130b3f0daf9d": [["title"], " vergeten"],
-  "4c038f36c3acf7ca": ["Methode op ", ["environment"]],
   "7fd64dbb5d3ef423": "Cloudaanbieder",
   "bd9f90b23eb90dc2": "Je eigen API-sleutel gebruiken",
   "f524249a7d244eac": "Transcriberen op",
@@ -3183,7 +3201,18 @@
     " om spraakinvoer te gebruiken."
   ],
   "71ed2e273170fb9a": "Toegang tot microfoon toestaan",
-  "8826d571202a4a94": "Voorkeursvolgorde",
+  "caba0d2991f8a230": "Geavanceerd",
+  "9915f362476c5c3d": ["Klaar op ", ["environment"]],
+  "44393bcb4395f090": ["Aanbevolen voor ", ["language"], " · ", ["size"]],
+  "245c4473a9c5c88f": "Modellen",
+  "bc80ec6e30170e5f": "Transcriptie op het apparaat",
+  "5d91deb6e6c5cb88": "Klaar",
+  "b4239818d2052662": "Niet beschikbaar op dit apparaat",
+  "e88db7d860006478": "Modellen, cloudaanbieders en microfoons",
+  "514df1d43762b1f4": "Kies onder Transcriberen op een omgeving om de modellen en cloudaanbieder ervan te beheren.",
+  "5e35e364facce359": "Microfoons",
+  "19263db00cd9f2e1": "Modellen, cloudaanbieders, microfoons en voorlezen",
+  "488fc9e2bd5323f0": [["model"], " downloaden"],
   "62f9788402a6a6eb": "Spraakinvoer gebruikt de eerste verbonden microfoon in deze lijst. Tik op een rij om de volgorde te wijzigen. Een bekabelde of bluetoothmicrofoon wordt met naam toegevoegd zodra hij wordt gevonden of gebruikt; veeg naar links over een microfoon met naam om hem te vergeten.",
   "4e85a11ace639888": "Verbonden microfoons zoeken",
   "9eb02ae37e08e478": [
@@ -3480,6 +3509,7 @@
   "13f7bdd4cffdd47c": "Model niet beschikbaar. Open de modelinstellingen.",
   "d718fdf33b5ef28a": "Je volgende bericht start een nieuwe sessie. De agent ziet eerdere berichten in dit gesprek niet.",
   "4fd2650e76e97386": "Transcriberen",
+  "771962ef67527f6f": "Spatie om te gebruiken",
   "59d08d0655f9c685": "Deze verbinding kan deze taak niet besturen. Je kunt je concept nog wel bewerken.",
   "0fd616f271df36e3": "open",
   "d373676784a91203": "gesloten",
@@ -3603,6 +3633,11 @@
   "46537f0d9f731ba8": "Kan de inlogpagina niet openen.",
   "26b95e1b582381ed": "Geef toegang in je browser. Daarna opent er een pagina die misschien niet laadt: kopieer het adres van die pagina en plak het hier.",
   "08ace06c89b1257e": "Inloggen afronden",
+  "702686f194689cec": "Niet meer vragen",
+  "688280f8a1e75025": "Uitzetten",
+  "6a8ce5846e51d3bd": [["server"], " uitschakelen voor agents in T3 Code"],
+  "2f534072153fe558": "Uitgeschakeld",
+  "a10f79215faceff5": [["preview"], ", uitgeschakeld"],
   "9fe86c1eda93d28b": ["Afbeelding niet beschikbaar. ", ["detail"]],
   "b0869ddd3f0cf8c2": "Deze verbinding kan geen bestanden op de host lezen. Koppel opnieuw met een nieuwe link om het te bekijken.",
   "bd07c6957afd1119": "Kan het werk van de subagent niet laden.",
@@ -3666,7 +3701,7 @@
       }
     ]
   ],
-  "dbee4a379a014b98": "Vul de openstaande antwoorden in",
+  "65ad422d24f5314e": "Kies alles wat van toepassing is",
   "ae12c2b2be63ee1b": "Of typ een eigen antwoord",
   "3e6dabf84db3ba18": "Antwoorden versturen",
   "fab1b6c87b210073": "Sluiten zonder te antwoorden",
@@ -3678,7 +3713,6 @@
   "dbdf2bf688ab29ef": "Stoppen",
   "82da957e7e4f0b27": "Kan workflow niet stoppen",
   "00dc6c25d399e444": "Agent kan niet worden gestopt",
-  "db457aeeb32629cc": "Geen agents in deze beurt.",
   "c0ba1ec68e4e3faf": "Opdracht",
   "56a4f42d7088ad75": "Monitor",
   "51501c6c2d5a471e": "Achtergrondtaak",
@@ -3994,6 +4028,30 @@
   "4a026afae5f2ff86": "Er is nu niets om te resetten.",
   "31f9b9adac633168": "Geen resettegoed meer over.",
   "24b652dda26e8062": "Dat tegoed is al gebruikt.",
+  "fb8d1b27c581abb5": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["formatted"], " sessie"],
+        "other": [["formatted"], " sessies"]
+      }
+    ]
+  ],
+  "b8edb943bfbbf168": [["share"], " van de kosten"],
+  "c7450e8d6a3fcc4a": [["share"], " van de tokens"],
+  "d818fe0e2e529c56": "API-schatting",
+  "caba8b8c1ca63a47": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["tokens"], " token"],
+        "other": [["tokens"], " tokens"]
+      }
+    ]
+  ],
+  "95937b8d260b6a03": [["timeLeft"], "% van het venster over"],
   "5994784ab1680709": "Gebruiken…",
   "490557ab1227b83b": "Resettegoed gebruiken?",
   "29178d667d6088bb": "Tegoed gebruiken",
@@ -4033,22 +4091,8 @@
   "85cec19205032d9a": "Gebruik",
   "2a9c310dfe03acff": "Gedeeld ChatGPT-gebruik",
   "3ef8f53ea80006dd": [["accounts"], ". Open ChatGPT met het account dat je hebt gekoppeld."],
-  "7b93ae1a94cbf801": "Ruwe tokenkosten",
   "1970dd579f8318a4": "Verwerkte tokens",
-  "5adf08393a398d50": "* bij afrekening tegen het volledige API-tarief",
-  "f76787a89714a83e": [
-    [
-      "count",
-      "plural",
-      {
-        "one": ["Over ", ["sessions"], " sessie"],
-        "other": ["Over ", ["sessions"], " sessies"]
-      }
-    ]
-  ],
   "4564e9e5b4079c9a": "Geen activiteit in deze periode.",
-  "fc558c93bfb05661": [["share"], " van de kosten · ", ["tokens"], " tokens"],
-  "537e46319d96bb6d": [["share"], " van de tokens · ", ["cost"]],
   "09babaefe414c995": [["tokens"], " per actief uur"],
   "e21525aaf4d46f6c": [["tokens"], " per actieve dag"],
   "3871b65032981a52": "Besparing door cache",
@@ -4075,8 +4119,6 @@
   "ad023fae4ab1cca4": "Snel",
   "7bb15878b4ca3ccb": "Ultrasnel",
   "6c9aa89730dc32f3": "Per model",
-  "fa9f7f538b97854d": [["share"], " van de tokens · geen bekende tarieven"],
-  "c6cd87704b0dea55": ["geen bekende tarieven · ", ["tokens"], " tokens"],
   "2f3938b87c64406c": "Zonder prijs",
   "960c41b8acd78b7a": "wordt nu gereset",
   "f7824e97228dad3e": "Wordt zo gereset",
@@ -4087,7 +4129,7 @@
   "acceb71163899fef": "Concept",
   "3c3a60f7ed588826": "Deze opname kon niet worden gelezen. Probeer opnieuw op te nemen.",
   "392ddd7038b5cc2b": "Voorbereiden",
-  "357e12a1c75e47a0": ["Opname ", ["time"]],
+  "b40f317a248dc666": "Opnemen",
   "ab3942bf93ba68fc": "Transcriberen",
   "14818869352bed1b": "Spraaktranscriptie kon deze taal niet voorbereiden.",
   "cc49f30722bb861a": "Spraaktranscriptie ondersteunt geen van je talen.",
@@ -4483,6 +4525,11 @@
     "Het beleid van ",
     ["organization"],
     " staat geen worktree-indelingscommando's van projecten toe."
+  ],
+  "7f077a6f7a5a8548": [
+    "Context voorbereiden terwijl de agent met ",
+    ["providers"],
+    " werkt. In tests met Codex daalden de pauzes van 7–8 seconden naar ongeveer 20 ms. Codex heeft remote compaction v2 nodig en past wijzigingen toe bij de volgende beurt."
   ],
   "5d32a2f2dc3fa825": "Standaard gebruiken",
   "9166fb07e13f1ba7": "Als je terugkomt",
@@ -7303,6 +7350,7 @@
   "52b4d993806cfd39": ["Deze browser kan ", ["codec"], " niet decoderen."],
   "76db937530aeb1a3": ["Videodecoder: ", ["message"]],
   "9689a1f05388dacc": "Deze browser kan de WebRTC-stream van dit apparaat niet afspelen.",
+  "fb333d76045b519b": "Dit apparaat is niet meer beschikbaar. Open het opnieuw om door te gaan.",
   "a39d28427152ff07": "Deze Device Hub levert geen vaste Duo-schermfeeds.",
   "f87190afbed03e8a": "De stream van het apparaat ontvangt geen video meer. Opnieuw verbinden…",
   "734a300760368b8c": [
@@ -8047,7 +8095,6 @@
   "a1dbcb6bfbe48af8": ["Kan geen feedback naar OpenAI sturen.\n\n", ["errorMessage"]],
   "7c3356f5c9b20257": "<1 min",
   "99176868269d7231": "Meer",
-  "d45dc451f6f567a2": "Ordenen",
   "9d8419ae066f8832": "Volgorde wijzigen",
   "912fa18b4e5bb780": "Heropenen",
   "1fd83569bffef27c": "Wekken",
@@ -8269,6 +8316,7 @@
   "8863b8ff85b21afd": "Spraaktranscriptie is niet beschikbaar.",
   "2f7255bb3a8f19cc": "Voor spraakinvoer is toegang tot de microfoon nodig.",
   "9f7fb2408b2b8d4c": "Kan de spraakopname niet starten.",
+  "a5f87c8cf33a6fcb": "Geen microfoon gevonden.",
   "1772cf06f647b1bf": "De spraakopname is onderbroken.",
   "5b8c82da953a2290": "Spraakinvoer is gestopt omdat de app naar de achtergrond ging.",
   "1d14864a4e15c953": "Kan de spraakopname niet afronden.",
@@ -8281,7 +8329,6 @@
   "8596c2ed86e11334": "Ongeldig antwoord van de spraakstream.",
   "f821e2d5a7b9f13b": "De spraakverbinding is verbroken. Neem opnieuw op.",
   "08a665e9d68c0120": "Kan geen verbinding maken met live transcriptie.",
-  "83d4b58f3b272668": "Spraakopnamen duren maximaal vijf minuten.",
   "e5dd1bc7e06d05c5": "Kan het microfoongeluid niet versturen.",
   "2aa7bc5b038bc9b2": "Kan de live transcriptie niet afronden.",
   "35bce3e0c031e2f9": "Context comprimeren mislukt",
@@ -10082,6 +10129,7 @@
   "69643c4709fff61e": [["hours"], " u ", ["minutes"], " min ", ["seconds"], " s"],
   "49be54dbb30869ff": [["hours"], " u ", ["seconds"], " s"],
   "a0617ef433010e57": "PR",
+  "c58b93a7d1fc5b54": "Issue",
   "bbb46141e6b2842e": "ID of link",
   "b6696b946a92478c": [["name"], " (setup, bij afronden)"],
   "28876a1af0f91aaf": [["name"], " (setup)"],
@@ -11086,7 +11134,6 @@
     ", via Instellingen → Delen en toegang of met `t3 auth pairing create`, en voer die hier in."
   ],
   "7faad0b047fe4aa9": "QR-code scannen",
-  "b39cfcc77695cca9": "Of voer hem in",
   "5aecefdf7630f733": "Tik om te scannen",
   "230a7de3117292db": "Of gebruik de beheerde relay",
   "5883004554464d02": "Omgevingen sluiten",
@@ -11220,6 +11267,8 @@
   "b8006d44bea13e81": "Er zijn meer zoekresultaten. Verfijn je zoekopdracht om ze te zien.",
   "d7cc941298fa5884": "Bestanden niet beschikbaar",
   "4d8592f80d61f581": "Geen bestanden gevonden",
+  "a8241e5e113bd569": "Regel selecteren",
+  "3febc68d653d9a80": "Regelbereik selecteren",
   "bbb646ab4aec078f": "Tekst selecteren",
   "0894d32c42fe7e31": "Platte tekst",
   "f6709876b351298a": "Bestanden zoeken sluiten",
@@ -11293,8 +11342,6 @@
   "52df2c66071357de": "Gesprekken filteren op project",
   "e0b74d6b4e32d3af": "Gespreksfilters wissen",
   "f046283284b14165": "Opent de instellingen van de omgeving",
-  "c690eb4cecfe1ee0": "Gesprekken uit alle omgevingen tonen",
-  "95777969dc4e701b": "Gesprekken uit alle projecten tonen",
   "c9490daa2b447b64": "Concept weggooien?",
   "002002033d8524aa": ["“", ["title"], "” wordt verwijderd."],
   "1abf6226cbbaa6cb": "Verwerpen",
@@ -11850,6 +11897,9 @@
   "7a5d1c9379d91c1d": "Laatste beurt",
   "7e1351b99dc87a64": "Beurt",
   "5278f972c1aa05e9": "Repository",
+  "fc09b2c29743bc12": "Regelselectie wissen",
+  "dcb66ca96253d444": "Selectie citeren in invoerveld",
+  "d1e9fedec3944e77": "Opmerking bij selectie",
   "2d6b4e67d9dec4b0": "Geen diffs om te reviewen",
   "7d35634b7d263808": "Dit gesprek heeft geen afgeronde diffs per beurt en de diff van de worktree is leeg.",
   "3431477a42a1792e": "Deze diff is leeg.",
@@ -11865,6 +11915,8 @@
   ],
   "f9e124abc0696b12": "Eigen diff-weergave niet beschikbaar. De ruwe patch wordt getoond.",
   "872ff6a35b52bd14": [["start"], " tot ", ["end"]],
+  "d5fee41d56b41893": "Bestandsfragment",
+  "ceaff808ba0d18b9": ["Review van PR #", ["number"]],
   "b0de4bd3441de464": "Bekijken",
   "1dfec1c0298657df": "regel",
   "c48d0a86cc82958b": "Het bestandsvoorbeeld is groter dan de limiet. De aantallen tellen alle wijzigingen mee.",
@@ -12120,6 +12172,8 @@
   "0a70d902051d79b2": "Zoekopdracht voor modellen wissen",
   "e72fc91d7b66d8a9": "Geen overeenkomende modellen",
   "855412abbed9880e": "Geen transcriptiemodellen",
+  "45ec8af7ad5160ba": "Kan transcriptiemodellen niet laden",
+  "7ee572efc5170f66": [["environment"], " heeft zijn modellijst niet teruggegeven."],
   "bdd86981622f76e5": "Probeer een andere naam of taal.",
   "53a5d4ef64195bf9": [["environment"], " heeft geen modellen om te tonen."],
   "dc16fc958b82f0b8": [
@@ -12206,6 +12260,9 @@
   "5e1c8b8b6c8dc95c": "voorkeursmicrofoon",
   "344f18b7e0c9de55": "volgorde microfoons",
   "854d61dc6458ad00": "bluetooth",
+  "4caa6ffee1092bb4": "voorlezen",
+  "546215171deda60b": "tekst naar spraak",
+  "2146c98fa97a90de": "spraakaanbieder",
   "dc845cca193227bc": "vastgezette projecten",
   "4152826c1131416d": "vertaling",
   "ecda66e1e997fa4d": "engels",
@@ -12221,6 +12278,7 @@
   "b97458947ebf9019": "klonen in hostmappen",
   "a9030c9eba6d00fd": "machine koppelen",
   "1760c55a7a195c2c": "kloncache",
+  "356b52cd742988fa": "comprimeren op de achtergrond",
   "e35396ecf826c594": "Gedeelde inhoud kan niet worden geïmporteerd",
   "e081de9587c0d7b0": "De gedeelde inhoud kon niet worden opgeslagen.",
   "d7bbfa130e6339e5": "Importeren annuleren",
@@ -12587,7 +12645,7 @@
       "t": "p"
     }
   },
-  "a5ab121035166e53": "Vul de openstaande antwoorden in",
+  "d6b5637818cf8693": "Kies alles wat van toepassing is",
   "545e67cafc32dc6b": "Deze verbinding kan geen antwoorden versturen.",
   "24072b0c95f5549b": [
     "Klonen van ",
@@ -12624,7 +12682,6 @@
     "Opent een alleen-lezenweergave van het gesprek van deze agent op ",
     ["label"]
   ],
-  "4c0433f2ec281a32": "Geen agents in deze beurt.",
   "9f8dd2a1ed8088ef": ["Volgorde van ", ["title"], " wijzigen"],
   "dc00611d101531f3": "Omhoog en Omlaag wijzigen de volgorde binnen deze sectie. Andere acties verplaatsen naar een andere sectie.",
   "667bf02685203ecc": "Gesprekken ordenen sluiten",
@@ -13173,20 +13230,6 @@
   ],
   "d0fa717d49d42313": "E-mailadres van account verbergen",
   "9028c87074e02483": "E-mailadres van account tonen",
-  "15e5138588b1ae1d": [
-    {
-      "t": "Text",
-      "i": 1,
-      "c": [
-        {
-          "i": 2,
-          "v": "v"
-        },
-        "%"
-      ]
-    },
-    " over"
-  ],
   "ef6f24ec951d5f6b": [
     {
       "i": 1,
@@ -13244,20 +13287,6 @@
   "68fe54fc4a6d82fb": "Verwerkte tokens per uur",
   "49d64133cd934a93": "Kosten per dag",
   "0c581a229e4b9f18": "Verwerkte tokens per dag",
-  "a9f93d88f46da966": [
-    ["share"],
-    " van de kosten · ",
-    ["tokens"],
-    " ",
-    [
-      "n",
-      "plural",
-      {
-        "one": "token",
-        "other": "tokens"
-      }
-    ]
-  ],
   "0bc681fd24f62161": [
     [
       "n",
@@ -13265,19 +13294,6 @@
       {
         "one": [["tokens"], " token naar cache geschreven"],
         "other": [["tokens"], " tokens naar cache geschreven"]
-      }
-    ]
-  ],
-  "cf2ff8847f78cd79": [
-    "geen bekende tarieven · ",
-    ["tokens"],
-    " ",
-    [
-      "n",
-      "plural",
-      {
-        "one": "token",
-        "other": "tokens"
       }
     ]
   ],
@@ -13292,13 +13308,10 @@
   "49c4cd88ca4d260a": "Geen activiteit in deze periode.",
   "a3edb5a4f8bb2dce": "Fout bij spraakinvoer sluiten",
   "e530f384a0d19632": "Dicteren annuleren",
-  "f03e8cc5b9869a42": "Dicteren afronden",
   "27462e1470f4846e": "Spraakinvoer voorbereiden",
+  "af3f008d527296eb": "Spraakinvoer stoppen",
   "90a904efa41ed1d8": "Microfooninstellingen openen",
   "7b24d6356be51736": "Dicteren starten",
-  "28e0e9951a3121ab": [["status"], ", dicteren in ", ["destination"]],
-  "26fd3bee79115f93": "Toont de bediening voor dicteren",
-  "c43ff42b3f7fabea": "Verbergt de bediening voor dicteren",
   "6cd19936ba9f9f89": "Dicteren opnieuw proberen",
   "136e886dfbe5951a": "De spraakrecorder is niet klaar. Probeer het opnieuw.",
   "8aa3e3ac3bbc5255": "Werk T3 Code bij om in een omgeving te transcriberen.",
@@ -13583,6 +13596,8 @@
   "60886391b6fa0380": "De sleutel van dit verzoek komt niet overeen. Weiger het.",
   "305873990baf4738": "Groepeer gesprekken in de zijbalk in projectmappen. Vastgezette gesprekken blijven bovenaan, en Uitgesteld en Afgerond blijven onder de mappen.",
   "ccc1e5c173b087a2": "Eenvoudige zijbalk (groeperen per project)",
+  "af6b4f3907152a1f": "Houd samenhangende gesprekken van een machine bij elkaar in de gesprekkenlijst, samen met gesprekken uit andere projecten en van andere machines. De agents op die machine kunnen groepen lezen en wijzigen. Zet het per machine aan. Groepen maak en bewerk je op het web of de desktop.",
+  "2f50aa20dc2b1bf0": "Gespreksgroepen",
   "d8869422c5aa73ba": "eenvoudige zijbalk",
   "389e6062b31e2e28": "groeperen per project",
   "d9de4536f5f3e2f0": "projectmappen",
@@ -13600,6 +13615,81 @@
   "f505b62311ba6476": "Andere omgevingen",
   "3b4b7b3a42fdd919": [["title"], " losmaken"],
   "d026e4c5624bd14c": [["title"], " vastzetten"],
+  "4b3c32488aeb6888": ["De sessie van dit apparaat op ", ["host"], " is verlopen"],
+  "4f999b756625e3c9": ["De toegang van dit apparaat tot ", ["host"], " is ingetrokken"],
+  "2c0262f6931c8c4d": [
+    "T3 Code op ",
+    ["host"],
+    " heeft de aanmelding van dit apparaat niet ontvangen"
+  ],
+  "96b19540d3b0d48b": "T3 Connect heeft het aanmeldingsbewijs van dit apparaat geweigerd",
+  "133b5b6c6db541b9": [
+    "T3 Code op ",
+    ["host"],
+    " heeft het aanmeldingsbewijs van dit apparaat geweigerd"
+  ],
+  "99764ff16fb386f2": ["Dit apparaat heeft geen toestemming voor toegang tot ", ["host"]],
+  "f121312ffb55e385": [
+    "De sessie van dit apparaat op ",
+    ["host"],
+    " is verlopen. Probeer het opnieuw, of meld je af bij T3 Connect en log opnieuw in."
+  ],
+  "296de0abdaad2844": [
+    "De sessie van dit apparaat op ",
+    ["host"],
+    " is verlopen. Koppel het opnieuw met een nieuwe koppellink van ",
+    ["host"],
+    "."
+  ],
+  "055014fc8f5555d6": [
+    "De toegang van dit apparaat tot ",
+    ["host"],
+    " is ingetrokken. Probeer het opnieuw, of keur dit apparaat opnieuw goed op ",
+    ["host"],
+    "."
+  ],
+  "f74bda2f439dc17e": [
+    "De toegang van dit apparaat tot ",
+    ["host"],
+    " is ingetrokken. Koppel het opnieuw met een nieuwe koppellink van ",
+    ["host"],
+    "."
+  ],
+  "16c7db717f07a9cc": [
+    "Controleer of een reverse proxy vóór ",
+    ["host"],
+    " de Authorization-header weghaalt, of koppel dit apparaat opnieuw met een nieuwe koppellink van ",
+    ["host"],
+    "."
+  ],
+  "2e7dc4607c528a79": "Probeer het opnieuw. Blijft het mislukken, meld je dan af bij T3 Connect en log opnieuw in.",
+  "f6b8265f592c9ff9": [
+    "Probeer het opnieuw. Blijft het mislukken, controleer dan elke proxy tussen dit apparaat en ",
+    ["host"],
+    ", of koppel dit apparaat opnieuw."
+  ],
+  "cfce15ec99663778": [
+    "De aanmelding van dit apparaat bij ",
+    ["host"],
+    " geeft niet de benodigde toegang. Probeer het opnieuw, of meld je af bij T3 Connect en log opnieuw in."
+  ],
+  "be9c037310085460": [
+    "De aanmelding van dit apparaat bij ",
+    ["host"],
+    " geeft niet de benodigde toegang. Koppel het opnieuw met een koppellink van ",
+    ["host"],
+    " die de benodigde rechten geeft."
+  ],
+  "a424fe10a4cfed9d": [
+    "T3 Code op ",
+    ["host"],
+    " heeft de aanmelding van dit apparaat niet geaccepteerd. Probeer het opnieuw, of meld je af bij T3 Connect en log opnieuw in."
+  ],
+  "57b997ea239b01eb": "De omgeving heeft geen inloggegevens ontvangen voor dit verzoek.",
+  "4e35f20768655e8d": "De omgevingssessie is verlopen.",
+  "3db2fe8775c0c11c": "De omgevingssessie is ingetrokken.",
+  "dfed99393c514126": "Deze omgevingssessie is verlopen. Vernieuw de pagina of koppel dit apparaat opnieuw.",
+  "e86e515f1ecc08b7": "Deze omgevingssessie is ingetrokken. Koppel dit apparaat opnieuw om weer toegang te krijgen.",
   "efe351f7ec99eea8": "Kan dit antwoord niet voorlezen.",
   "15dd6ee655517763": "Kan het voorlezen niet hervatten.",
   "a64fc1719e73c34e": "Vanaf hier voorlezen",
@@ -13901,5 +13991,152 @@
   "ee904ce2d9eb12e8": "Deze afbeelding kan niet worden geladen.",
   "3b4425712658dc07": "Sta in Instellingen toe dat T3 Code foto's toevoegt.",
   "9cbfb8fc9be6b579": ["Volgt pull requests ", ["references"]],
-  "8aa9ad39cfb09049": "De relay beperkt de updates over agentactiviteit van deze omgeving."
+  "8aa9ad39cfb09049": "De relay beperkt de updates over agentactiviteit van deze omgeving.",
+  "a00650204a67f954": "Alleen een adres dat T3 Connect heeft gevonden, kan direct worden gekoppeld.",
+  "3706b4712aa54731": "Maak verbinding met deze omgeving voordat je direct koppelt.",
+  "19ec7f443ee94399": "Werk T3 Code in deze omgeving bij om direct te koppelen.",
+  "2f27f3ecb9bf8c15": ["De omgeving kan geen koppelcode uitgeven: ", ["cause"]],
+  "fdf05ae83a79abfe": "Deze omgeving is niet meer opgeslagen.",
+  "515cd49a93147b17": "Dit apparaat kan het koppelverzoek niet ondertekenen.",
+  "e0714695efb14842": "automatisch gevonden",
+  "ef47854ab3206640": "Koppelen…",
+  "38d7dab5d4d934bd": "Direct koppelen",
+  "4d46008614db6682": "Maak via T3 Connect verbinding met deze omgeving voordat je direct koppelt.",
+  "392aee0f679754d8": "Je hebt je tijdens het koppelen afgemeld bij T3 Connect.",
+  "7277ba8fdbec9bf4": "direct gekoppeld",
+  "e5b172ccc7d67441": "Direct gekoppeld",
+  "58e50732a57c3e94": "Wordt verwijderd als je uitlogt bij T3 Connect of van account wisselt.",
+  "5a6ecd53c23f1ef1": [["address"], " · direct gekoppeld"],
+  "d26940b4c84bc412": "Kan niet direct koppelen",
+  "cf60d69dc03bf548": "Deze route is tijdens het koppelen gewijzigd of verwijderd.",
+  "20102b1884591f73": "Nog geen agents",
+  "c3a48b9bbe9004ae": "Verbruik tonen",
+  "9fb5b0ab2b41bf4d": "Vul de balken van de gebruikslimiet van 0% tot 100% gebruikt, in plaats van het resterende tegoed te laten leeglopen.",
+  "e888395725d21116": [
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "% gebruikt"
+  ],
+  "38d68ba0b865e92e": ["Segment ", ["index"], ", ", ["account"], ", ", ["used"], "% gebruikt"],
+  "97ae0f5d60afd341": [
+    "Segment ",
+    ["index"],
+    ", ",
+    ["account"],
+    ", ",
+    ["used"],
+    "% gebruikt, nog ",
+    ["timeLeft"],
+    "% van het venster over"
+  ],
+  "9bf9b364249a5911": [
+    "Segment ",
+    ["index"],
+    ", ",
+    ["account"],
+    ", ",
+    ["used"],
+    "% gebruikt, ",
+    ["resetsIn"],
+    ", ",
+    [
+      "credits",
+      "plural",
+      {
+        "one": [["credits"], " resettegoed gespaard"],
+        "other": [["credits"], " resettegoeden gespaard"]
+      }
+    ]
+  ],
+  "de9f2cc636afcbcc": [
+    "Segment ",
+    ["index"],
+    ", ",
+    ["account"],
+    ", ",
+    ["used"],
+    "% gebruikt, ",
+    ["resetsIn"]
+  ],
+  "e5335fa1b7001d1d": [
+    "Segment ",
+    ["index"],
+    ", ",
+    ["account"],
+    ", ",
+    ["used"],
+    "% gebruikt, ",
+    [
+      "credits",
+      "plural",
+      {
+        "one": [["credits"], " resettegoed gespaard"],
+        "other": [["credits"], " resettegoeden gespaard"]
+      }
+    ]
+  ],
+  "1eeeba74738311e6": "verbruikt gebruik tonen",
+  "772245fdd12318ab": "gebruiksbalken",
+  "71c594e13438765f": "richting van balken",
+  "24c14f913d529100": "gebruikt",
+  "5850f79d2878dffd": "resterend",
+  "60c30249e2f08911": "quotum",
+  "d3763974939986f2": "procent",
+  "0f31682a17c49180": [["used"], "% gebruikt"],
+  "c7f781342da64658": ["Gelijkmatig tempo: nu ", ["elapsed"], "% gebruikt"],
+  "e38451cf750023a4": [
+    "Gelijkmatig tempo: nu ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "% gebruikt"
+  ],
+  "675ace56292fd9f2": "Filteren op project",
+  "7a101aceb8045610": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " bezig"],
+        "other": [["count"], " bezig"]
+      }
+    ]
+  ],
+  "ed38905fcb789a13": ["Je sessie op ", ["targetName"], " kan geen koppelcodes maken."],
+  "1ea17acfdb86b419": "Liever een koppelcode gebruiken",
+  "0f383e3376d7de0b": ["Toegang op ", ["target"], " controleren…"],
+  "375a5129f8602c27": [["target"], " staat uit in deze app."],
+  "99cddd640ca89e9f": "Zet het aan om zonder koppelcode te koppelen.",
+  "36f90da0385c22bf": ["Verbinden met ", ["target"], "…"],
+  "a225a064cdcfc41a": [["target"], " heeft dit apparaat nog niet goedgekeurd."],
+  "9a0dec0467a9d35e": ["Kan geen verbinding maken met ", ["target"], "."],
+  "308d0f4d21435be5": [["target"], " is niet online in T3 Code."],
+  "8b02d3cdb4d6ac64": "Start T3 Code daar en maak opnieuw verbinding om zonder koppelcode te koppelen.",
+  "c582e63ceef6b938": "Controlescript (optioneel)",
+  "88ce790ab2ad728f": "Draait vóór elke geplande uitvoering. De agent start alleen als het script eindigt met 0.",
+  "b751a2090c6d9411": "Draait vóór elke geplande uitvoering. De agent start alleen als het script eindigt met code 0.",
+  "41c31c6ea26aba37": "Ordenen",
+  "cdba86ce40c29852": "Overdragen",
+  "1957ad8996a70911": [
+    "In wachtrij (#",
+    ["position"],
+    ", ",
+    [
+      "state",
+      "select",
+      {
+        "locked": "vergrendeld",
+        "mergeable": "klaar om te mergen",
+        "other": "wacht op checks",
+        "queued": "wachtend",
+        "unmergeable": "kan niet mergen"
+      }
+    ],
+    ")"
+  ],
+  "c868b348e6b2f4b0": "Uit wachtrij verwijderen",
+  "a8edc9a3b31cf829": "Uit wachtrij verwijderen?"
 }
